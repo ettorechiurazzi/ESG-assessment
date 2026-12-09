@@ -110,7 +110,7 @@ Il management indica che l'innovazione dovrebbe generare il 50% del margine al 2
 |---|---|
 | CdA holding Casillo Partecipazioni | 5 uomini, 1 indipendente. Presidente Pasquale Casillo, AD Cataldo Piccarreta |
 | CdA Casillo S.p.A. SB (dal 6/2/2026) | 7 membri, 2 donne, 3 indipendenti. Nuovi comitati CCRS (controllo, rischi e sostenibilità) e CNR (nomine e remunerazione). Presidente e AD Francesco Casillo |
-| Comitato ESG | Istituito l'11/1/2024; nel 2024 si è riunito una sola volta |
+| Comitato ESG / CCRS | Comitato ESG istituito l'11/1/2024: nel primo anno una sola riunione, riunioni trimestrali previste dal 2025 (BdS 2024). La frequenza delle riunioni del Comitato ESG / CCRS non è rendicontata per il 2025 |
 | Responsabile d'impatto (Società Benefit) | Il CFO, Sebastiano Miscioscia |
 | Remunerazione legata a obiettivi ESG | Assente |
 | Rating e certificazioni | Standard Ethics EE, Rating di Legalità ★★++, SA8000, UNI/PdR 125, ISO 14001, BRC; ISO 45001 solo su 3 siti; adempimento collaborativo con l'Agenzia delle Entrate |
