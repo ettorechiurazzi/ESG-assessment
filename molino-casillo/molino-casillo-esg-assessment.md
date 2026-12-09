@@ -82,7 +82,7 @@ Il management indica che l'innovazione dovrebbe generare il 50% del margine al 2
 - **Scope 3.** Nel 2024 il gruppo aveva uno degli inventari GHG più completi del settore molitorio italiano. Nel 2025 lo abbandona "per completezza dei dati", proprio quando i clienti pastai (Barilla in testa) chiedono dati di filiera per i propri target SBTi Scope 3. È il gap più grave dell'edizione 2025.
 - **Comunicazione del -99%.** Comunicato senza la versione location-based, rischia di essere classificato come claim ambientale fuorviante. Dal 27/9/2026 si applica la Direttiva UE 2024/825 (EmpCo) sulle pratiche commerciali `[Non verificato: stato del recepimento italiano]`.
 - **Bosco di Cecibizzo.** I circa 150 ha di compensazione sono citati come leva climatica dal 2024, ma la silvicoltura non è ancora avviata (2025). Usarlo in comunicazione prima dei lavori espone a critiche.
-- **Altograno.** La LCA di Quantis (-24/-25% CO2e rispetto a semole e farine Casillo) è un asset reale. Non risulta però un'EPD verificata e pubblicata, mentre il sito altograno.co la cita.
+- **Altograno.** La LCA di Quantis (-24/-25% CO2e rispetto a semole e farine Casillo) è un asset reale, ed è pubblicata un'EPD per i mix Pasta, Pane e Pizza. Va verificata la formulazione del confronto: la LCA misura il -25% rispetto a semole e farine Casillo, mentre il sito altograno.co parla di "farina tradizionale".
 
 ### 2.3 KPI sociali e di filiera
 
@@ -142,7 +142,7 @@ Assurance, Standard Ethics, Società Benefit, Legalità, adempimento collaborati
 
 **Gap 3 — Società Benefit senza racconto.** Lo status dal 2023 e un BIA vicino alla soglia B Corp sono quasi invisibili all'esterno. La Relazione d'Impatto usa obiettivi Sì/No poco misurabili: sul clima nel 2025 ne sono raggiunti 3 su 7, mancati carbon footprint completa, riduzione dello Scope 3, Cecibizzo e riduzione della plastica.
 
-**Gap 4 — Claim di prodotto da mettere in sicurezza.** Su altograno.co compaiono claim nutrizionali e di salute ("benefici comprovati") mentre il report dice che l'iter EFSA è "in corso", e claim ambientali (LCA ed EPD) senza EPD pubblicata. La scheda tecnica indica l'origine "UE/non UE". Per un marchio che deve sostenere la crescita all'estero e in Italia, il rischio regolatorio (claim salutistici e normativa EmpCo) e reputazionale è concreto `[Inferenza]`.
+**Gap 4 — Claim di prodotto da mettere in sicurezza.** Su altograno.co compaiono claim nutrizionali e di salute ("benefici comprovati") mentre il report dice che l'iter EFSA è "in corso", e claim ambientali basati su LCA ed EPD (pubblicata per i mix Pasta, Pane e Pizza): il confronto del -25% di CO2e va verificato e, separatamente, vanno verificati i claim nutrizionali. La scheda tecnica indica l'origine "UE/non UE". Per un marchio che deve sostenere la crescita all'estero e in Italia, il rischio regolatorio (claim salutistici e normativa EmpCo) e reputazionale è concreto `[Inferenza]`.
 
 ---
 
@@ -231,7 +231,7 @@ Le aree sono ordinate per urgenza `[Inferenza su tutto il blocco: valutazione st
 **Proposta:**
 - revisione dei claim di Altograno e Molino Casillo (sostenibile, -25% CO2, benefici di salute, compensazione con Cecibizzo);
 - matrice "claim → prova → formulazione consigliata";
-- pubblicazione dell'EPD verificata;
+- verifica della coerenza tra il claim del -25% di CO2e e l'EPD pubblicata (mix Pasta, Pane e Pizza);
 - racconto della Lavorazione Circolare® costruito sui risultati della LCA.
 
 **Valore:** protegge la crescita dei marchi (obiettivo €100 mln) e l'export.
