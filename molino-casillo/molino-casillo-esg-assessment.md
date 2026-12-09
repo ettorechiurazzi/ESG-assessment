@@ -196,6 +196,17 @@ Assurance, Standard Ethics, Società Benefit, Legalità, adempimento collaborati
 
 Le aree sono ordinate per urgenza `[Inferenza su tutto il blocco: valutazione strategica, non dato]`.
 
+**Raccordo con il "Road to 2030".** Il management indica tre pilastri: qualità e innovazione, brand, internazionalizzazione (Foodweb, ott. 2026). Ogni area di lavoro sostiene almeno uno di questi pilastri:
+
+| Area | Qualità e innovazione | Brand | Internazionalizzazione | Leva di business principale |
+|---|---|---|---|---|
+| 7.1 Origine e qualità del grano | ● | ● | | Fiducia di pastai e consumatori, gestione del rischio reputazionale |
+| 7.2 Report → narrativa | | ● | ● | Materiali per buyer B2B ed esteri |
+| 7.3 Claim Altograno e marchi | ● | ● | ● | Protezione della crescita dei marchi (da €70 a €100 mln) |
+| 7.4 Piano 2030 / Società Benefit | ● | | ● | Requisiti ESG dei clienti (Scope 3, SBTi), accesso a finanza sostenibile |
+| 7.5 Programma di filiera | ● | ● | | Sicurezza degli approvvigionamenti, dati Scope 3 per i clienti |
+| 7.6 Ascolto degli stakeholder | ● | | | Materialità più solida, contenuti per la narrativa |
+
 ### 7.1 Origine e qualità del grano: una posizione pubblica del gruppo (0–3 mesi)
 **Situazione:** il dibattito con Coldiretti è aperto, la linea Prime Terre promette il 100% italiano e sul sito manca una posizione ufficiale del gruppo sull'origine dei grani.
 **Proposta:**

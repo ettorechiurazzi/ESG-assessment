@@ -21,10 +21,12 @@ Il report non è redatto solo internamente:
 - La proposta va presentata come complementare al team ESG interno, che può diventare l'alleato interno. Le aree 7.2, 7.4 e 7.6 vanno costruite con loro, non al posto loro.
 - Sulla strategia c'è già un advisor: il Piano di Sostenibilità (7.4) va agganciato al "Road to 2030" senza sovrapporsi a quel lavoro.
 
-## 2. Lettore potenziale: Vincenzo Casillo
+## 2. Lettore potenziale: Vincenzo Casillo, Business and Strategy Manager
 
-- Profilo LinkedIn indicato da Ettore: linkedin.com/in/vincenzo-casillo-7b4893170. Non ho potuto aprirlo, perché LinkedIn richiede il login, e non conosco il suo ruolo attuale.
-- Nei report il nome compare come fondatore storico, nella denominazione della Fondazione Vincenzo Casillo ETS e in corrispondenza della lettera iniziale del Sustainability Report 2023 (p.5). Le lettere 2024 e 2025 sono firmate da Pasquale Casillo come Presidente di Casillo Partecipazioni. `[Non verificato]` Non so se il Vincenzo del 2023 sia la stessa persona del profilo LinkedIn.
+- Ruolo indicato da Ettore: **Business and Strategy Manager**. Il profilo LinkedIn (linkedin.com/in/vincenzo-casillo-7b4893170) non l'ho potuto aprire: LinkedIn richiede il login.
+- Un "Vincenzo Casillo" compare in corrispondenza della lettera iniziale del Sustainability Report 2023 (p.5). `[Non verificato]` Non so se sia la stessa persona o un riferimento al fondatore.
+- **Cosa gli interessa, probabilmente [Inferenza]:** il "Road to 2030" (commodity → ingredient company, export x3, brand), il business case, il rapporto con i clienti pastai e con Barilla. È verosimilmente vicino all'advisor strategico del piano. La sostenibilità va presentata come leva di business, non come compliance. Per questo il documento principale contiene una tabella che collega ogni area di lavoro ai tre pilastri del "Road to 2030".
+- **Come porta d'ingresso [Inferenza]:** è il punto di partenza naturale per 7.4 (Piano 2030 e Società Benefit) e 7.3 (claim e marchi), e un possibile sponsor per 7.1 (origine del grano) se la vede come tema di posizionamento strategico. Per 7.2 e 7.6 gli interlocutori operativi restano la Funzione Sustainability e la Funzione Organizzazione.
 - Per questo il documento principale:
   - non contiene valutazioni commerciali, interlocutori o rischi di relazione;
   - presenta le dichiarazioni pubbliche della famiglia solo come fatti di cronaca;
@@ -46,7 +48,7 @@ Il report non è redatto solo internamente:
 **Sequenza consigliata:** entrare con 7.2 (veloce) o 7.1 (urgente), a seconda di quanto il cliente sente la pressione della polemica. Usare il lavoro sui dati per arrivare a 7.4 + 7.5, con 7.3 come modulo collaterale.
 
 ## 4. Domande aperte prima di un incontro
-1. Che ruolo ha oggi Vincenzo Casillo, e quale porta d'ingresso rappresenta?
+1. Vincenzo Casillo è coinvolto nel lavoro sul "Road to 2030" con l'advisor esterno? Ha un mandato anche sulla sostenibilità o sulla Società Benefit?
 2. Qual è il perimetro dell'incarico di Value ESG (solo materialità o tutto il report)?
 3. A che punto è l'operazione Barilla (firma o closing)?
 4. Il gruppo vuole esporsi pubblicamente sull'origine del grano, o preferisce gestirla solo verso i clienti B2B?
