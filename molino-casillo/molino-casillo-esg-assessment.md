@@ -16,7 +16,7 @@
 4. **La polemica con Coldiretti è un rischio aperto e non governato.** Ad agosto 2026 Francesco Casillo dichiara a Forbes: "La pasta è buona non perché è fatta di grano italiano". Coldiretti Puglia reagisce con le accuse sul "grano canadese al glifosato". Il sito istituzionale non dice nulla sull'origine del grano, mentre la linea Prime Terre, fatta "con Coldiretti", promette il 100% italiano. Il report rendiconta 17.443 analisi su fitofarmaci, ma il dato non viene usato nella comunicazione.
 5. **Il gruppo sta cambiando assetto.** I ricavi scendono da €2,2 mld (2022) a €1,15 mld (2025). Il piano "Road to 2030" punta a passare da commodity company a ingredient company: export x3, marchio Molino Casillo da €70 a €100 mln, Altograno. È in corso un'offerta per due molini Barilla, con nuovo CdA e consiglieri indipendenti. Il "Piano di Sostenibilità" è dichiarato "in preparazione".
 
-**Lettura per Véritable [Inferenza]:** Casillo non ha bisogno di "fare il bilancio di sostenibilità", perché lo fa già bene con consulenti ed EY. Ha bisogno di **tradurre una disclosure tecnica in una posizione pubblica difendibile**: sull'origine del grano, sui claim di Altograno e su cosa significa essere Società Benefit per un trader di commodity. Gli angoli di attacco sono nella Sezione 7.
+**In sintesi [Inferenza]:** la macchina di rendicontazione di Casillo (Funzione Sustainability interna, consulenti, assurance EY) funziona e produce dati di qualità. Il passo che manca è **tradurre questa disclosure tecnica in una posizione pubblica chiara e difendibile**: sull'origine del grano, sui claim di Altograno e su cosa significa essere Società Benefit per un gruppo che è anche trader di commodity. Le aree di lavoro proposte sono nella Sezione 7.
 
 ---
 
@@ -100,7 +100,7 @@ Il management indica che l'innovazione dovrebbe generare il 50% del margine al 2
 | Diritti umani in filiera (lavoro forzato e minorile) | "Non applicabile" | "Non applicabile" | "Non applicabile" |
 
 **Osservazioni [Inferenza]:**
-- Il calo dall'88% al 36,5% è lo stesso indicatore (sede del fornitore, a valore). Una spiegazione plausibile è la fusione 2024: prima i molini compravano grano estero tramite Casillo Commodities Italia, una società italiana del gruppo che quindi contava come "fornitore locale". **Il dato 2023 sovrastimava l'italianità degli acquisti** e nessun report lo chiarisce. In piena polemica con Coldiretti è un'incongruenza che un giornalista può trovare in dieci minuti.
+- Il calo dall'88% al 36,5% è lo stesso indicatore (sede del fornitore, a valore). Una spiegazione plausibile è la fusione 2024: prima i molini compravano grano estero tramite Casillo Commodities Italia, una società italiana del gruppo che quindi contava come "fornitore locale". Se è così, il dato 2023 non rappresentava l'origine effettiva degli acquisti, e nessun report lo chiarisce. Nel contesto del dibattito sull'origine del grano conviene spiegarlo in modo proattivo.
 - Il trading compra in prevalenza fuori dall'UE (69,8% a valore nel 2023: Messico, Canada, Turchia; nel 2025 soprattutto USA, Canada, Turchia, Ucraina). Dichiarare "non applicabili" i rischi di lavoro forzato e minorile è difficile da sostenere davanti a un buyer internazionale.
 - La parte sociale migliora: infortuni in calo, PdR 125 ottenuta a gennaio 2026, gender pay gap in riduzione. La dimensione del gender gap (circa 22%) e un CdA della holding tutto maschile restano visibili.
 
@@ -130,7 +130,7 @@ I punti di forza sono il fotovoltaico in crescita (+86% in due anni), il 99% di 
 I punti di forza sono la sicurezza in netto miglioramento nel 2025, SA8000, PdR 125, la Fondazione Vincenzo Casillo, le partnership con ITS AgriPuglia, l'Università di Bari, il Politecnico di Bari, Agritech e Puratos, e le accademie per i clienti professionali. I punti deboli sono un gender pay gap ancora sopra il 20%, i contributi alla Fondazione in calo (da €400k a €300k) e soprattutto la **filiera agricola assente dalla rendicontazione**: nessun dato su agricoltori, prezzi, contratti pluriennali e rischi sociali nell'import.
 
 ### 3.3 Governance — 🟢 Solida (in evoluzione)
-Assurance, Standard Ethics, Società Benefit, Legalità, adempimento collaborativo, nuovo CdA con indipendenti e comitati sono elementi da azienda quotata più che da gruppo familiare. Il limite è la distanza tra il governo formale della sostenibilità (comitati, report) e le scelte di posizionamento pubblico, che restano personali e non coordinate con la narrativa Società Benefit, come mostra il caso Forbes/Coldiretti.
+Assurance, Standard Ethics, Società Benefit, Legalità, adempimento collaborativo, nuovo CdA con indipendenti e comitati sono elementi da azienda quotata più che da gruppo familiare. Lo spazio di miglioramento è il raccordo tra il governo formale della sostenibilità (comitati, report) e il posizionamento pubblico del gruppo: il dibattito sull'origine del grano dell'estate 2026 mostra che oggi i due piani non sono collegati da una posizione condivisa.
 
 ---
 
@@ -192,72 +192,60 @@ Assurance, Standard Ethics, Società Benefit, Legalità, adempimento collaborati
 
 ---
 
-## 7. Angoli di attacco per una collaborazione Véritable
+## 7. Aree di lavoro proposte
 
-Gli angoli sono ordinati per urgenza e facilità di ingresso `[Inferenza su tutto il blocco: valutazione strategica, non dato]`.
+Le aree sono ordinate per urgenza `[Inferenza su tutto il blocco: valutazione strategica, non dato]`.
 
-### A1 — "Il grano giusto": posizione pubblica sull'origine (urgente, 0–3 mesi)
-**Problema:** la polemica con Coldiretti è aperta, il messaggio del presidente contraddice Prime Terre e il sito tace.
+### 7.1 Origine e qualità del grano: una posizione pubblica del gruppo (0–3 mesi)
+**Situazione:** il dibattito con Coldiretti è aperto, la linea Prime Terre promette il 100% italiano e sul sito manca una posizione ufficiale del gruppo sull'origine dei grani.
 **Proposta:**
 - position paper e pagina "Origine e qualità dei grani", con dati che Casillo ha già (% di origine per divisione, 235.282 analisi, controlli su fitofarmaci e micotossine, protocolli d'import);
-- riconciliazione del dato 88% → 36,5%;
-- linee guida di messaggio per il vertice e media training;
-- architettura che tenga insieme Prime Terre (italiano) e miscela (qualità e sicurezza) senza contraddizioni.
+- spiegazione del passaggio dall'88% al 36,5% di acquisti da fornitori italiani;
+- linee guida di messaggio condivise tra vertice, comunicazione e marketing;
+- un'architettura di marca che tenga insieme Prime Terre (filiera italiana) e miscele (qualità e sicurezza) in un racconto unico.
 
-**Perché Véritable:** è brand activism nella forma più concreta: prendere posizione su un tema divisivo con dati di terza parte. Il caso è pugliese e il dialogo con Coldiretti Puglia è recuperabile, visto che è già partner dell'Agrifood Hub.
-**Interlocutore:** Francesco Casillo (presidente e AD di Casillo S.p.A.), direzione comunicazione e marketing.
-**Rischio:** il tema è politico e la famiglia potrebbe preferire il silenzio. Va proposto come gestione del rischio reputazionale, non come campagna.
+**Valore:** trasforma un tema di rischio in una posizione documentata. Coldiretti Puglia è già partner dell'Agrifood Hub, quindi il dialogo ha una base concreta.
 
-### A2 — Dal report alla narrativa: KPI leggibili e coerenza dei dati (rapido, 1–4 mesi)
-**Problema:** c'è un report da 172 pagine e un sito fermo al 2024, con dati incoerenti in giro.
+### 7.2 Dal report a una narrativa leggibile (1–4 mesi)
+**Situazione:** il Bilancio di Sostenibilità 2025 conta 172 pagine con assurance, mentre il sito istituzionale non riporta KPI e i numeri in circolazione non sono allineati.
 **Proposta:**
-- sintesi pubblica del BdS 2025 in formato breve (10 KPI, 5 impegni);
-- revisione della sezione sostenibilità del sito e allineamento dei numeri (impianti, fatturato, "100% verde");
-- kit per buyer B2B e per i mercati esteri del piano 2030.
+- sintesi pubblica del Bilancio 2025 in formato breve (10 KPI, 5 impegni);
+- revisione della sezione sostenibilità del sito e allineamento dei numeri (impianti, fatturato, "100% energia verde");
+- kit sostenibilità per buyer B2B e per i mercati esteri del piano 2030.
 
-**Perché è un buon ingresso:** è un lavoro circoscritto, a budget contenuto, che rende visibile un investimento che Casillo ha già fatto.
+**Valore:** rende visibile un investimento in rendicontazione che il gruppo fa già da 13 anni.
 
-### A3 — Messa in sicurezza dei claim di Altograno e del marchio (1–6 mesi)
-**Problema:** claim nutrizionali, di salute e ambientali (LCA ed EPD) su un marchio da €30 mln di investimento, nell'anno in cui si applica la Direttiva EmpCo.
+### 7.3 Solidità dei claim di Altograno e dei marchi (1–6 mesi)
+**Situazione:** su un marchio con circa €30 mln di investimento convivono claim nutrizionali, di salute e ambientali (LCA ed EPD), nell'anno in cui si applica la Direttiva UE 2024/825 sui claim ambientali.
 **Proposta:**
-- audit dei claim di Altograno e Molino Casillo (sostenibile, -25% CO2, benefici di salute, compensazione con Cecibizzo);
-- matrice "claim → prova → formulazione ammessa";
+- revisione dei claim di Altograno e Molino Casillo (sostenibile, -25% CO2, benefici di salute, compensazione con Cecibizzo);
+- matrice "claim → prova → formulazione consigliata";
 - pubblicazione dell'EPD verificata;
-- storytelling della Lavorazione Circolare® fondato sulla LCA.
+- racconto della Lavorazione Circolare® costruito sui risultati della LCA.
 
-**Leva commerciale:** protegge la crescita dei marchi (da €70 a €100 mln) e l'export.
+**Valore:** protegge la crescita dei marchi (obiettivo €100 mln) e l'export.
 
-### A4 — Piano di Sostenibilità 2030 e Società Benefit "con i numeri" (strategico, 6–12 mesi)
-**Problema:** il Piano di Sostenibilità è "in preparazione", non ci sono target, lo Scope 3 è stato abbandonato e gli obiettivi della Relazione d'Impatto sono Sì/No.
+### 7.4 Piano di Sostenibilità 2030 e Società Benefit con obiettivi misurabili (6–12 mesi)
+**Situazione:** il Piano di Sostenibilità è "in preparazione", non ci sono target quantitativi, lo Scope 3 non è stato calcolato nel 2025 e gli obiettivi della Relazione d'Impatto sono in forma Sì/No.
 **Proposta:**
-- co-design del piano, allineato al "Road to 2030", con pochi target misurabili: Scope 1+2 location-based, ripristino dello Scope 3 per tonnellata (utile ai clienti pastai), % di grano da programmi di filiera, gender pay gap, acqua in Puglia;
-- riscrittura delle finalità di beneficio comune con KPI;
-- roadmap verso la certificazione B Corp (BIA 79,7, soglia 80).
+- piano allineato al "Road to 2030", con pochi target misurabili: Scope 1+2 location-based, ripristino dello Scope 3 per tonnellata (utile ai clienti pastai), % di grano da programmi di filiera, gender pay gap, acqua in Puglia;
+- finalità di beneficio comune riformulate con KPI;
+- percorso verso la certificazione B Corp (BIA 79,7, soglia 80).
 
-**Perché ora:** l'offerta per i molini Barilla porta un cliente con target SBTi. Il nuovo CdA ha un comitato CCRS che dovrà approvare un piano.
-**Nota:** la parte tecnica (calcolo GHG, SBTi) richiede un partner specialistico. Véritable guida la strategia e la narrativa.
+**Valore:** l'eventuale ingresso di siti Barilla porta un cliente con target SBTi, e il nuovo comitato CCRS di Casillo S.p.A. è la sede naturale per approvare un piano.
 
-### A5 — Programma di filiera con nome e numeri (strategico, 12–24 mesi)
-**Problema:** agricoltori e contratti di filiera non sono mai rendicontati. Pivetti ("Campi Protetti") e Barilla (Carta del Mulino) hanno programmi riconoscibili.
+### 7.5 Un programma di filiera con nome e numeri (12–24 mesi)
+**Situazione:** agricoltori e contratti di filiera non sono rendicontati, mentre Pivetti ("Campi Protetti") e Barilla (Carta del Mulino) hanno programmi riconoscibili.
 **Proposta:**
-- trasformare Prime Terre, oggi una linea di prodotto, in programma di filiera rendicontato: agricoltori, ettari, prezzi o contratti pluriennali (la richiesta di Cia), pratiche agronomiche, biodiversità;
-- comunicarlo verso i pastai clienti e il territorio.
+- far evolvere Prime Terre da linea di prodotto a programma di filiera rendicontato: agricoltori, ettari, contratti pluriennali, pratiche agronomiche, biodiversità;
+- comunicarlo ai pastai clienti e al territorio.
 
-**Valore:** risponde insieme a Coldiretti, ai clienti con target Scope 3 e al calo dei fornitori italiani.
+**Valore:** risponde insieme alle attese delle organizzazioni agricole, ai clienti con target Scope 3 e al tema dell'origine.
 
-### A6 — Stakeholder engagement reale (trasversale)
-**Problema:** la materialità 2024–2025 è stata fatta con focus group interni e consulenti, senza agricoltori, pastai, comunità di Corato e lavoratori.
-**Proposta:** un percorso di ascolto strutturato (panel agricoltori, tavolo pastai, survey dipendenti, anche come Indagine di Clima) che alimenti la materialità 2026 e dia contenuti alla narrativa.
-**Leva:** è un formato già nel portafoglio Véritable e porta valore anche verso l'assurance di EY.
-
-### Sequenza consigliata
-Entrare con **A2 (veloce, a basso rischio)** o **A1 (urgente, ad alto valore)**, a seconda di quanto il cliente sente la pressione della polemica. Usare il lavoro sui dati per arrivare ad **A4 + A5**, il vero progetto pluriennale, con **A3** come modulo collaterale per il marketing.
-
-### Domande da chiarire prima di un incontro
-1. Chi è l'interlocutore: holding (Pasquale Casillo, Piccarreta), Casillo S.p.A. (Francesco Casillo), marketing (marchio Molino Casillo) o CFO/Responsabile d'impatto?
-2. Chi redige oggi il BdS? Il nome del consulente non compare nei report; va verificato per non proporre un lavoro sovrapposto.
-3. Qual è lo stato dell'operazione Barilla (firma o closing)?
-4. Il gruppo vuole davvero esporsi sul tema dell'origine, o preferisce gestirlo solo verso i clienti B2B?
+### 7.6 Ascolto degli stakeholder (trasversale)
+**Situazione:** la materialità 2024–2025 è stata costruita con focus group interni e consulenti, senza la voce diretta di agricoltori, pastai, comunità e lavoratori.
+**Proposta:** un percorso di ascolto strutturato (panel agricoltori, tavolo pastai, survey ai dipendenti) che alimenti la materialità 2026 e dia contenuti concreti alla narrativa.
+**Valore:** rafforza la doppia materialità, che oggi EY esclude dal perimetro dell'assurance, e produce storie vere da raccontare.
 
 ---
 
@@ -266,7 +254,6 @@ Entrare con **A2 (veloce, a basso rischio)** o **A1 (urgente, ad alto valore)**,
 - **Fonti primarie lette per intero:** Sustainability Report 2023 (128 pp.), Bilancio di Sostenibilità 2024 (224 pp., e versione inglese equivalente), Bilancio di Sostenibilità 2025 (172 pp., pubblicato a luglio 2026), Relazioni d'Impatto 2023, 2024 e 2025, Politica per la parità di genere, tutti scaricati da casillogroup.com. I dettagli con numero di pagina sono negli allegati A1, A2 e A3. Attenzione: la convenzione dei numeri di pagina cambia tra gli allegati, come spiegato all'inizio di ciascuno.
 - **Competitor e aspetti corporate:** report di sostenibilità di GMI, Pivetti, Grassi e l'Annual Report Barilla 2025 (letti); GoodMills, Agugiaro e Rachello (solo pagine web); stampa 2025–2026 (Forbes, Milano Finanza, ItaliaOggi, Ristorando, Foodweb, ilikepuglia, Il Sole 24 Ore, Dissapore, Il Fatto Quotidiano, comunicati Intesa Sanpaolo e Cassa Centrale). Dettagli e URL nell'allegato A4. forbes.it blocca il download automatico, quindi le citazioni Forbes vengono da Forbes Brasil e dalle riprese di ItaliaOggi e Dissapore.
 - **Non verificato:** stato dell'operazione Barilla a dicembre 2026; cifre di stampa sul fatturato; la dichiarazione "70% della pasta italiana"; lo stato del recepimento italiano della Direttiva 2024/825; le cause del calo della quota di fornitori italiani (ipotesi di effetto fusione).
-- **Caso storico:** nel 2006 Francesco Casillo fu arrestato a Trani per un carico di grano canadese contestato per ocratossina; è stato assolto nel 2012 e la Cassazione gli ha riconosciuto il risarcimento per ingiusta detenzione (fonti: Il Giornale, Il Foglio; allegato A4). Lo cito solo come contesto della sensibilità del gruppo sul tema dell'import. Non è un elemento di valutazione e non va usato nei materiali per il cliente.
 - La scorecard è qualitativa: valuta disclosure e comunicazione pubbliche, non le performance operative, che non sono state verificate con audit.
 
 **Fonti principali:**

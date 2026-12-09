@@ -170,12 +170,7 @@ Riferimento Casillo: 26.656 follower sulla pagina LinkedIn "casillo-group".
    - Forbes BR nota che la scheda tecnica di Altograno riporta "materie prime… agricoltura UE/non UE". Gli studi clinici indipendenti su Altograno erano attesi a dicembre 2026.
    - Il Fatto Quotidiano (29/11/2026, rubrica "Speaker's corner") critica la campagna Coldiretti contro il grano canadese ("il rischio non ha passaporto"), ma non nomina Casillo: https://www.ilfattoquotidiano.it/2026/11/29/glifosato-grano-canadese-coldiretti-notizie/8583173/
    - Proteste fisiche davanti agli impianti Casillo tra agosto e novembre 2026: non trovate. Blitz Coldiretti precedenti al porto di Manfredonia (2025) e di Bari (2023) non sono attribuiti a Casillo nelle fonti viste.
-2. **Caso storico ocratossina (Trani, 2006).**
-   - Arresto di Francesco Casillo per un carico canadese (motonave Loch Alyn, Bari) ritenuto contaminato da ocratossina (Il Giornale, 11/1/2006): https://www.ilgiornale.it/news/importava-e-vendeva-grano-cancerogeno-imprenditore-manette.html
-   - Assolto nel 2012. Nel 2021 la Cassazione gli ha riconosciuto il risarcimento per ingiusta detenzione.
-   - L'arresto è collegato al "sistema Trani" (pm Savasta e gip Nardi, poi condannati per altre vicende) (Il Foglio, 3/7/2021): https://ilfoglio.it/giustizia/2021/07/03/news/magistrati-sequestratori-di-persona--135894
-   - [Inferenza] Il tema "grano estero e salubrità" ha un precedente mediatico per il gruppo, anche se si è chiuso con l'assoluzione.
-3. **Antitrust e prezzi del grano.** Procedimenti AGCM su Casillo: non trovati. ItaliaOggi cita "la vittoria dei molitori sull'annullamento del monitoraggio Ismea sui costi di produzione" come contenzioso di settore, senza nominare Casillo.
+2. **Antitrust e prezzi del grano.** Procedimenti AGCM su Casillo: non trovati. ItaliaOggi cita "la vittoria dei molitori sull'annullamento del monitoraggio Ismea sui costi di produzione" come contenzioso di settore, senza nominare Casillo.
 
 ### Rapporti con i pastai
 - Claim di Francesco Casillo: «in 7 pacchi di pasta su 10» c'è materia prima trasformata da Casillo (Forbes BR). È un'auto-dichiarazione [Non verificato].
