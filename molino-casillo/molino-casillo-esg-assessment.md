@@ -175,7 +175,7 @@ I contenuti osservati per il pubblico professionale (YouTube Molino Casillo, Lin
 | Barilla (€4,8 mld) | Annual report integrato | n.v. | Sì | **SBTi 1,5°C al 2030** | Carta del Mulino, Mulino Charter grano duro | ⭐ | 🟢 | ⭐ |
 | Agugiaro & Figna · Molino Rachello | n.v. | n.v. | n.v. | n.v. | n.v. | — | — | — |
 
-*Agugiaro & Figna è Società Benefit e B Corp; Molino Rachello è B Corp (punteggio 94,9). Ho fatto solo una verifica rapida, senza leggere i loro report.*
+*Agugiaro & Figna è Società Benefit dal 2024 e B Corp "dal 28 giugno 2026" secondo il sito aziendale; Molino Rachello è B Corp (punteggio 94,9 `[Non verificato: dato da fonte secondaria]`). Non ho letto per intero i loro report. Il modo in cui comunicano ai professionisti è descritto al punto 5.3.*
 
 *Confidence benchmark: 6/10. Per Casillo, GMI, Pivetti, Grassi e Barilla ho letto i report; per GoodMills, Agugiaro e Rachello solo pagine web e verifiche rapide.*
 
@@ -190,6 +190,24 @@ I contenuti osservati per il pubblico professionale (YouTube Molino Casillo, Lin
 **vs. Molino Grassi / Agugiaro & Figna / Rachello.** Sono player di nicchia che usano bio, B Corp e Società Benefit come leva di marca premium. Casillo è già Società Benefit e a un passo dalla soglia B Corp, ma non usa questo status per il marchio Molino Casillo `[Inferenza]`.
 
 **vs. GoodMills.** Il primo molitore europeo è indietro sul reporting. Sui mercati esteri del piano 2030, Casillo può differenziarsi con la disclosure se la rende leggibile.
+
+### 5.3 La sostenibilità nei canali per i professionisti
+
+Ho verificato come 9 molini usano la sostenibilità verso panificatori, pizzaioli e pasticceri: siti professionali, schede e brochure di prodotto, progetti dedicati. Almeno 5 la usano in modo visibile:
+
+| Modello | Esempi | Cosa offre al professionista |
+|---|---|---|
+| Filiera con certificazione di terza parte | Pivetti (Campi Protetti, CSQA; linea pizzeria Gran Riserva), Rachello (Oasi Rachello), Caputo (Grano Nostrum, da verificare) | Origine e tracciabilità da raccontare al cliente finale |
+| Comunità e strumenti | Agugiaro / Le 5 Stagioni ("Pizzaiolo per il Cambiamento": manifesto, premio al Campionato Mondiale della Pizza, misurazione della sostenibilità in 12 pizzerie pilota) | Un ruolo attivo e un riconoscimento comunicabile |
+| Biodiversità e co-produzione | Petra / Molino Quaglia (Neogranìa: i professionisti "adottano" un raccolto), Grassi (grani antichi, bio) | Un racconto di prodotto distintivo |
+
+Non la usano invece i molini centrati su performance tecnica e volumi: Spadoni, Dallagiovanna e GMI, la cui brochure Linea Pizza 2026 non parla di sostenibilità.
+
+Il racconto prevalente è filiera e origine, non dati ambientali. Claim di CO2 per kg di farina sulle schede professionali non ne ho trovati; le LCA restano a livello di progetto. Dati sull'interesse dei professionisti italiani sono scarsi. L'unico trovato viene da un progetto emiliano con QR e impronta carbonica: voto medio 4,13/5 dai panificatori, "quasi la metà" disposta a riconoscere un valore aggiunto, campione non indicato. Nessun concorrente pubblica l'effetto commerciale.
+
+`[Inferenza]` Nel segmento artigianale premium la sostenibilità è un elemento di differenziazione già usato da concorrenti diretti, due dei quali sono Società Benefit o B Corp. Casillo ha elementi equivalenti o più solidi: una LCA con numeri (Altograno), una filiera con nome (Prime Terre), lo status di Società Benefit e un B Impact Assessment a 79,7. Non li usa però nei canali per i professionisti.
+
+*Confidence 6/10: siti e progetti letti direttamente; i canali social dei concorrenti non sono verificati. Dettaglio e fonti nell'allegato A6.*
 
 ---
 
@@ -238,6 +256,7 @@ Le aree sono ordinate per urgenza `[Inferenza su tutto il blocco: valutazione st
 - sintesi pubblica del Bilancio 2025 in formato breve (10 KPI, 5 impegni);
 - revisione della sezione sostenibilità del sito e allineamento dei numeri (impianti, fatturato, "100% energia verde");
 - kit sostenibilità per buyer B2B e per i mercati esteri del piano 2030;
+- contenuti di sostenibilità per i professionisti, costruiti su ciò che Casillo ha già (LCA di Altograno, Prime Terre con dati, Lavorazione Circolare), sul modello di quanto fanno Pivetti, Rachello e Le 5 Stagioni (punto 5.3);
 - piano editoriale sulle iniziative già realizzate (energia rinnovabile, Cecibizzo, ITS e formazione, persone, Agrifood Hub in vista dell'apertura), distinto per pubblico: corporate e finanza, professionisti, territorio.
 
 **Valore:** rende visibile un investimento in rendicontazione che il gruppo fa già da 13 anni.
@@ -280,6 +299,7 @@ Le aree sono ordinate per urgenza `[Inferenza su tutto il blocco: valutazione st
 
 - **Fonti primarie lette per intero:** Sustainability Report 2023 (128 pp.), Bilancio di Sostenibilità 2024 (224 pp., e versione inglese equivalente), Bilancio di Sostenibilità 2025 (172 pp., pubblicato a luglio 2026), Relazioni d'Impatto 2023, 2024 e 2025, Politica per la parità di genere, tutti scaricati da casillogroup.com. I dettagli con numero di pagina sono negli allegati A1, A2 e A3. Attenzione: la convenzione dei numeri di pagina cambia tra gli allegati, come spiegato all'inizio di ciascuno.
 - **Competitor e aspetti corporate:** report di sostenibilità di GMI, Pivetti, Grassi e l'Annual Report Barilla 2025 (letti); GoodMills, Agugiaro e Rachello (solo pagine web); stampa 2025–2026 (Forbes, Milano Finanza, ItaliaOggi, Ristorando, Foodweb, ilikepuglia, Il Sole 24 Ore, Dissapore, Il Fatto Quotidiano, comunicati Intesa Sanpaolo e Cassa Centrale). Dettagli e URL nell'allegato A4. forbes.it blocca il download automatico, quindi le citazioni Forbes vengono da Forbes Brasil e dalle riprese di ItaliaOggi e Dissapore.
+- **Comunicazione della sostenibilità ai professionisti da parte dei concorrenti (allegato A6):** siti professionali, brochure e progetti di 9 molini; social non verificati; diversi siti bloccati (Caputo, sottopagine Pivetti).
 - **Comunicazione delle iniziative (allegato A5):** siti del gruppo letti per intero, stampa online 2023–2026, social solo in parte (LinkedIn Casillo, Facebook e Instagram non consultabili in automatico).
 - **Non verificato:** stato dell'operazione Barilla a dicembre 2026; cifre di stampa sul fatturato; la dichiarazione "70% della pasta italiana"; lo stato del recepimento italiano della Direttiva 2024/825; le cause del calo della quota di fornitori italiani (ipotesi di effetto fusione).
 - La scorecard è qualitativa: valuta disclosure e comunicazione pubbliche, non le performance operative, che non sono state verificate con audit.
