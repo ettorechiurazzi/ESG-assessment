@@ -144,6 +144,21 @@ Assurance, Standard Ethics, Società Benefit, Legalità, adempimento collaborati
 
 **Gap 4 — Claim di prodotto da mettere in sicurezza.** Su altograno.co compaiono claim nutrizionali e di salute ("benefici comprovati") mentre il report dice che l'iter EFSA è "in corso", e claim ambientali basati su LCA ed EPD (pubblicata per i mix Pasta, Pane e Pizza): il confronto del -25% di CO2e va verificato e, separatamente, vanno verificati i claim nutrizionali. La scheda tecnica indica l'origine "UE/non UE". Per un marchio che deve sostenere la crescita all'estero e in Italia, il rischio regolatorio (claim salutistici e normativa EmpCo) e reputazionale è concreto `[Inferenza]`.
 
+Sul sito di Altograno i numeri ambientali non sono allineati tra loro né con il report. La home riporta "fino al 25% di CO2 equivalente". La pagina "Lavorazione circolare" riporta "fino a -29% emissioni CO2" e "-32% eutrofizzazione" "in confronto a semola e farine tradizionali". Nel Bilancio 2025 il GWP è -25% per la pasta e -24% per il pane, -29% è il valore di eutrofizzazione e acqua per la pasta, e il confronto è con semole e farine Casillo `[verificato sulla pagina il 10/12/2026; non verificato rispetto all'EPD]`.
+
+**Gap 5 — Iniziative realizzate, ma non raccontate.** Le Relazioni d'Impatto documentano risultati concreti che non arrivano ai canali esterni:
+- i 3 nuovi impianti fotovoltaici del 2025 (35.169 MWh autoprodotti);
+- il Bosco di Cecibizzo, assente dal sito e con stampa solo locale nel 2023;
+- il Rating di Legalità del settembre 2025;
+- il dottorato con l'Università di Bari e la relativa pubblicazione;
+- il sostegno all'ITS Agroalimentare (in stampa compare solo la nomina del presidente);
+- il welfare per i dipendenti;
+- il nuovo CdA con indipendenti, ripreso dalla stampa trade ma assente dal sito.
+
+Le iniziative comunicate bene sono quelle di prodotto (Altograno, Germolio) e i rating (Standard Ethics). Non compaiono all'esterno nemmeno gli obiettivi mancati: Scope 3, plastica nel packaging, compensazione tramite Cecibizzo, Piano di Sostenibilità ancora "in preparazione". La stampa lo ha già notato (Teleborsa, ottobre 2025: "in attesa del Piano di Sostenibilità"). Prime Terre è il caso opposto: il sito la presenta come filiera con Coldiretti, ma i report 2024–2025 non ne danno dati.
+
+I contenuti osservati per il pubblico professionale (YouTube Molino Casillo, LinkedIn Altograno) trattano ricette, eventi, nutrizione e sport. La sostenibilità compare solo come aggettivo o come claim di prodotto. Il silenzio riguarda però anche il canale corporate, che si rivolge a banche, GDO e partner industriali. Una scelta di target, quindi, non basta a spiegarlo `[Inferenza]`. LinkedIn Casillo, Facebook e Instagram non sono stati consultati in modo completo (dettaglio e limiti nell'allegato A5).
+
 ---
 
 ## 5. Benchmark competitivo
@@ -222,7 +237,10 @@ Le aree sono ordinate per urgenza `[Inferenza su tutto il blocco: valutazione st
 **Proposta:**
 - sintesi pubblica del Bilancio 2025 in formato breve (10 KPI, 5 impegni);
 - revisione della sezione sostenibilità del sito e allineamento dei numeri (impianti, fatturato, "100% energia verde");
-- kit sostenibilità per buyer B2B e per i mercati esteri del piano 2030.
+- kit sostenibilità per buyer B2B e per i mercati esteri del piano 2030;
+- piano editoriale sulle iniziative già realizzate (energia rinnovabile, Cecibizzo, ITS e formazione, persone, Agrifood Hub in vista dell'apertura), distinto per pubblico: corporate e finanza, professionisti, territorio.
+
+**Da chiarire insieme:** la scelta di non parlare di sostenibilità ai professionisti della panificazione è voluta, perché il target non la considera rilevante, o è un tema non ancora affrontato? La risposta cambia il tipo di lavoro: nel primo caso la sostenibilità va portata soprattutto sui canali corporate e B2B industriali; nel secondo serve una linea di racconto anche per i professionisti.
 
 **Valore:** rende visibile un investimento in rendicontazione che il gruppo fa già da 13 anni.
 
@@ -264,6 +282,7 @@ Le aree sono ordinate per urgenza `[Inferenza su tutto il blocco: valutazione st
 
 - **Fonti primarie lette per intero:** Sustainability Report 2023 (128 pp.), Bilancio di Sostenibilità 2024 (224 pp., e versione inglese equivalente), Bilancio di Sostenibilità 2025 (172 pp., pubblicato a luglio 2026), Relazioni d'Impatto 2023, 2024 e 2025, Politica per la parità di genere, tutti scaricati da casillogroup.com. I dettagli con numero di pagina sono negli allegati A1, A2 e A3. Attenzione: la convenzione dei numeri di pagina cambia tra gli allegati, come spiegato all'inizio di ciascuno.
 - **Competitor e aspetti corporate:** report di sostenibilità di GMI, Pivetti, Grassi e l'Annual Report Barilla 2025 (letti); GoodMills, Agugiaro e Rachello (solo pagine web); stampa 2025–2026 (Forbes, Milano Finanza, ItaliaOggi, Ristorando, Foodweb, ilikepuglia, Il Sole 24 Ore, Dissapore, Il Fatto Quotidiano, comunicati Intesa Sanpaolo e Cassa Centrale). Dettagli e URL nell'allegato A4. forbes.it blocca il download automatico, quindi le citazioni Forbes vengono da Forbes Brasil e dalle riprese di ItaliaOggi e Dissapore.
+- **Comunicazione delle iniziative (allegato A5):** siti del gruppo letti per intero, stampa online 2023–2026, social solo in parte (LinkedIn Casillo, Facebook e Instagram non consultabili in automatico).
 - **Non verificato:** stato dell'operazione Barilla a dicembre 2026; cifre di stampa sul fatturato; la dichiarazione "70% della pasta italiana"; lo stato del recepimento italiano della Direttiva 2024/825; le cause del calo della quota di fornitori italiani (ipotesi di effetto fusione).
 - La scorecard è qualitativa: valuta disclosure e comunicazione pubbliche, non le performance operative, che non sono state verificate con audit.
 
