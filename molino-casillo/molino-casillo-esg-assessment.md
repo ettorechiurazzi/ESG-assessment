@@ -240,8 +240,6 @@ Le aree sono ordinate per urgenza `[Inferenza su tutto il blocco: valutazione st
 - kit sostenibilità per buyer B2B e per i mercati esteri del piano 2030;
 - piano editoriale sulle iniziative già realizzate (energia rinnovabile, Cecibizzo, ITS e formazione, persone, Agrifood Hub in vista dell'apertura), distinto per pubblico: corporate e finanza, professionisti, territorio.
 
-**Da chiarire insieme:** la scelta di non parlare di sostenibilità ai professionisti della panificazione è voluta, perché il target non la considera rilevante, o è un tema non ancora affrontato? La risposta cambia il tipo di lavoro: nel primo caso la sostenibilità va portata soprattutto sui canali corporate e B2B industriali; nel secondo serve una linea di racconto anche per i professionisti.
-
 **Valore:** rende visibile un investimento in rendicontazione che il gruppo fa già da 13 anni.
 
 ### 7.3 Solidità dei claim di Altograno e dei marchi (1–6 mesi)
