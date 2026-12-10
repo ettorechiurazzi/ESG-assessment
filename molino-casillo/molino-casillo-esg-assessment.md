@@ -12,7 +12,7 @@
 
 1. **Il reporting di Casillo è il più strutturato tra i molitori italiani.** Ha 13 edizioni, GRI "in accordance" con lo standard di settore GRI 13, limited assurance di EY, doppia materialità con 39 impatti/rischi/opportunità (IRO), tabella di raccordo ESRS e rating Standard Ethics "EE". Nessun peer italiano del panel ha tutti questi elementi insieme.
 2. **Sul clima l'edizione 2025 fa un passo indietro.** Nel 2024 lo Scope 3 era calcolato (1,1 Mt CO2e, verificato da Bureau Veritas) e valeva il 97% delle emissioni. Nel 2025 non è stato calcolato. Il gruppo comunica un -99% di Scope 2, ma il dato dipende dalle Garanzie d'Origine: in location-based il calo è del 20%. Mancano target climatici, piano di transizione e impegno SBTi, mentre Barilla, cliente e controparte M&A, ha target SBTi al 2030.
-3. **La filiera è il punto più esposto.** Agricoltori sotto contratto e contratti di filiera non sono mai rendicontati. Il Codice fornitori, al 2025, è firmato dal 55% dei fornitori core, che valgono il 27% degli acquisti. La quota di acquisti dei molini da fornitori con sede in Italia passa dall'88% (2023) al 36,5% (2024) e al 38,2% (2025). Nessun documento commenta il calo.
+3. **La filiera è il punto più esposto.** Agricoltori sotto contratto e contratti di filiera non sono mai rendicontati. Nel 2025 il Codice fornitori è stato inviato a fornitori core che valgono circa il 27% degli acquisti core, e il 55% di loro l'ha firmato. La quota di spesa della divisione Industrial verso fornitori con sede in Italia passa dall'88% (2023) al 36,5% (2024) e al 38,2% (2025). Il dato indica dove ha sede chi vende, non dove è coltivato il grano, e nessun documento commenta il calo.
 4. **La polemica con Coldiretti è un rischio aperto e non governato.** Ad agosto 2026 Francesco Casillo dichiara a Forbes: "La pasta è buona non perché è fatta di grano italiano". Coldiretti Puglia reagisce con le accuse sul "grano canadese al glifosato". Il sito istituzionale non dice nulla sull'origine del grano, mentre la linea Prime Terre, fatta "con Coldiretti", promette il 100% italiano. Il report rendiconta 17.443 analisi su fitofarmaci, ma il dato non viene usato nella comunicazione.
 5. **Il gruppo sta cambiando assetto.** I ricavi scendono da €2,2 mld (2022) a €1,15 mld (2025). Il piano "Road to 2030" punta a passare da commodity company a ingredient company: export x3, marchio Molino Casillo da €70 a €100 mln, Altograno. È in corso un'offerta per due molini Barilla, con nuovo CdA e consiglieri indipendenti. Il "Piano di Sostenibilità" è dichiarato "in preparazione".
 
@@ -94,7 +94,7 @@ Il management indica che l'innovazione dovrebbe generare il 50% del margine al 2
 | Fondazione V. Casillo (€) | 400.000 | 400.000 | 300.000 |
 | Acquisti dei molini da fornitori con sede in Italia (a valore) | 88% | 36,5% | 38,2% |
 | Fornitori di grano italiano qualificati | 52% | circa 52–53% | n.r. |
-| Codice di condotta fornitori | "In definizione" | Adottato a nov. 2024, firmatari n.r. | Firmato dal 55% dei core (27% degli acquisti) |
+| Codice di condotta fornitori | "In definizione" | Adottato a nov. 2024, firmatari n.r. | Inviato a fornitori core pari a circa il 27% degli acquisti core; firmato dal 55% di loro |
 | Analisi di sicurezza alimentare (di cui fitofarmaci) | 100.913 (n.r.) | 72.532 (n.r.) | 235.282 (17.443) |
 | Agricoltori e contratti di filiera | n.r. | n.r. | n.r. |
 | Diritti umani in filiera (lavoro forzato e minorile) | "Non applicabile" | "Non applicabile" | "Non applicabile" |
