@@ -157,7 +157,7 @@ Sul sito di Altograno i numeri ambientali non sono allineati tra loro né con il
 
 Le iniziative comunicate bene sono quelle di prodotto (Altograno, Germolio) e i rating (Standard Ethics). Non compaiono all'esterno nemmeno gli obiettivi mancati: Scope 3, plastica nel packaging, compensazione tramite Cecibizzo, Piano di Sostenibilità ancora "in preparazione". La stampa lo ha già notato (Teleborsa, ottobre 2025: "in attesa del Piano di Sostenibilità"). Prime Terre è il caso opposto: il sito la presenta come filiera con Coldiretti, ma i report 2024–2025 non ne danno dati.
 
-I contenuti osservati per il pubblico professionale (YouTube Molino Casillo, LinkedIn Altograno) trattano ricette, eventi, nutrizione e sport. La sostenibilità compare solo come aggettivo o come claim di prodotto. Il silenzio riguarda però anche il canale corporate, che si rivolge a banche, GDO e partner industriali. Una scelta di target, quindi, non basta a spiegarlo `[Inferenza]`. LinkedIn Casillo, Facebook e Instagram non sono stati consultati in modo completo (dettaglio e limiti nell'allegato A5).
+I contenuti osservati per il pubblico professionale (YouTube Molino Casillo, LinkedIn Altograno) trattano ricette, eventi, nutrizione e sport. La sostenibilità compare solo come aggettivo o come claim di prodotto. Anche il sito corporate non riporta le iniziative del 2025. LinkedIn Casillo, Facebook e Instagram non sono stati consultati in modo completo (dettaglio e limiti nell'allegato A5).
 
 ---
 
